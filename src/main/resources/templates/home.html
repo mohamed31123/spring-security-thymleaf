@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Page d'accueil</title>
+</head>
+<body>
+
+<h2>Bienvenue dans l'application</h2>
+
+<p>
+    Vous êtes connecté avec succès. Sélectionnez l'espace que vous souhaitez consulter :
+</p>
+
+<ul>
+    <li>
+        <a th:href="@{/user/dashboard}">Accéder à l'espace utilisateur</a>
+    </li>
+
+    <li>
+        <a th:href="@{/admin/dashboard}">Accéder à l'espace administrateur</a>
+    </li>
+</ul>
+
+<a th:href="@{/logout}">Se déconnecter</a>
+
+</body>
+</html>
